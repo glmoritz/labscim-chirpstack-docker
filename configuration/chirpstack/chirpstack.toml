@@ -68,6 +68,18 @@
     "au915_1"
   ]
 
+  # ADR plugins.
+  #
+  # The LabSCim "Modified ADR" (mean-SNR variant) behind the paper's LoRaOnlyADR
+  # result. Ported from the v3 Go plugin glmoritz/labscimadr, which does not load
+  # into ChirpStack v4. To use it, set the device profile's ADR algorithm to
+  # "LabSCim ADR algorithm"; leaving it on "Default ADR algorithm" gives the stock
+  # max-SNR behaviour used by LoRaOnly.
+  adr_plugins=[
+    "/etc/chirpstack/adr_labscim.js"
+  ]
+
+
 
 # API interface configuration.
 [api]
