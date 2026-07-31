@@ -1,7 +1,7 @@
 // LabSCim ADR algorithm — ChirpStack v4 JS ADR plugin.
 //
 // This is a faithful port of the ChirpStack v3 network-server Go plugin
-// `github.com/glmoritz/labscimadr` (src/main.go, commit ac5a749, 2021-08-23),
+// `github.com/glmoritz/labscimadr` (src/main.go, commit ac5a749),
 // which itself is brocaar's stock v3 default ADR handler
 // (chirpstack-network-server/v3 internal/adr/default.go @ v3.14.0) with ONE
 // logic change: the SNR used to compute the rate/power margin is the MEAN of
