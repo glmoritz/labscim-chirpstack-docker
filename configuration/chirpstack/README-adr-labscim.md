@@ -10,7 +10,7 @@ current TxPowerIndex (`getMeanSNR`), instead of the stock **max** over history
 
 ## Provenance
 Ported faithfully from the ChirpStack **v3** network-server Go plugin
-`github.com/glmoritz/labscimadr` (`src/main.go`, commit `ac5a749`, 2021-08-23), which the
+`github.com/glmoritz/labscimadr` (`src/main.go`, commit `ac5a749`), which the
 paper's original `LoRaOnlyADR` data was generated with. The v3 Go plugin does not load into
 ChirpStack v4, so this JS port reproduces the identical algorithm on the current v4 stack.
 
